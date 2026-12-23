@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TRACE: see, change and repeat your Mac’s web requests</title>
+  <meta name="description" content="TRACE is an HTTP and HTTPS debugging proxy for macOS. Watch what your apps send, change it on the way, and send it again.">
+  <meta property="og:title" content="TRACE for macOS">
+  <meta property="og:description" content="Watch what your apps send, change it on the way, and send it again.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://supr-design.github.io/Trace-releases/">
+  <meta property="og:image" content="https://supr-design.github.io/Trace-releases/assets/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://supr-design.github.io/Trace-releases/">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#main"><img src="assets/icon.png" width="36" height="36" alt="">TRACE</a>
+      <nav aria-label="Page">
+        <a href="#work">What it does</a>
+        <a href="#themes">Themes</a>
+        <a href="#features">All features</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+      <a class="btn go" href="#download">Coming soon</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="hero">
+      <div class="wrap hero-top">
+        <h1>See what your apps say</h1>
+        <div class="hero-copy">
+          <p class="lead">TRACE sits between your Mac and the internet. Watch every web request, change it on the way, and send it again.</p>
+          <div>
+            <div class="cta">
+              <a class="btn go big" href="#download">Coming soon</a>
+              <a class="btn big" href="#features">All features</a>
+            </div>
+            <p class="needs">Free for 7 days, then $45 a year (₹1,999 in India). macOS 14 or later, Apple silicon</p>
+          </div>
+        </div>
+      </div>
+      <div class="wire" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="stage"><div class="wrap">
+        <div class="scroll" tabindex="0" role="region" aria-label="Picture of the TRACE window"><img class="shot" src="assets/app.webp" width="2600" height="988" alt="The TRACE window: services and apps on the left, a list of requests in the middle, and the chosen request’s headers and JSON reply on the right"></div>
+        <p>The requests shown are sample data.</p>
+      </div></div>
+    </div>
+
+    <section class="jobs" id="work"><div class="wrap">
+      <h2>Find the call. Fix the call.</h2>
+      <div class="job">
+        <div>
+          <h3>Know where the time went</h3>
+          <p>The waterfall splits each request into finding the address, connecting, waiting and downloading. You can see at once whether to blame the network, the server or a very large picture.</p>
+          <p>Requests that ran together overlap, so a slow chain is easy to spot.</p>
+        </div>
+        <div class="falls" role="group" aria-label="Sample waterfall of eight requests">
+          <div class="key"><span style="--k:var(--sky)">DNS</span><span style="--k:var(--steel)">TCP</span><span style="--k:var(--blue)">TLS</span><span style="--k:var(--yellow)">Wait</span><span style="--k:var(--green)">Download</span></div>
+          <ol>
+            <li><span class="n">shop.example/</span><span class="bar" aria-hidden="true"><b style="--s:0;--w:15.7"><i class="d" style="--f:18"></i><i class="c" style="--f:22"></i><i class="l" style="--f:41"></i><i class="w" style="--f:123"></i><i class="g" style="--f:60"></i></b></span><span class="t">264 ms</span></li>
+            <li><span class="n">/app.js</span><span class="bar" aria-hidden="true"><b style="--s:16;--w:16.7"><i class="d" style="--f:12"></i><i class="c" style="--f:15"></i><i class="l" style="--f:30"></i><i class="w" style="--f:43"></i><i class="g" style="--f:180"></i></b></span><span class="t">280 ms</span></li>
+            <li><span class="n">/style.css</span><span class="bar" aria-hidden="true"><b style="--s:17.3;--w:5.2"><i class="w" style="--f:38"></i><i class="g" style="--f:50"></i></b></span><span class="t">88 ms</span></li>
+            <li><span class="n">/hero.jpg</span><span class="bar" aria-hidden="true"><b style="--s:20.2;--w:33.6"><i class="d" style="--f:25"></i><i class="c" style="--f:19"></i><i class="l" style="--f:38"></i><i class="w" style="--f:63"></i><i class="g" style="--f:420"></i></b></span><span class="t">565 ms</span></li>
+            <li><span class="n">/v1/session</span><span class="bar" aria-hidden="true"><b style="--s:25;--w:9"><i class="d" style="--f:9"></i><i class="c" style="--f:14"></i><i class="l" style="--f:26"></i><i class="w" style="--f:91"></i><i class="g" style="--f:12"></i></b></span><span class="t">152 ms</span></li>
+            <li><span class="n">/v1/cart</span><span class="bar" aria-hidden="true"><b style="--s:31;--w:13.9"><i class="w" style="--f:213"></i><i class="g" style="--f:20"></i></b></span><span class="t">233 ms</span></li>
+            <li><span class="n">/graphql</span><span class="bar" aria-hidden="true"><b style="--s:36.3;--w:10.3"><i class="w" style="--f:143"></i><i class="g" style="--f:30"></i></b></span><span class="t">173 ms</span></li>
+            <li><span class="n">/v2/intents</span><span class="bar" aria-hidden="true"><b style="--s:65.2;--w:34.8"><i class="d" style="--f:21"></i><i class="c" style="--f:24"></i><i class="l" style="--f:47"></i><i class="w" style="--f:483"></i><i class="g" style="--f:10"></i></b></span><span class="t">585 ms</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="job flip">
+        <div class="rules">
+          <div class="rule"><b>Breakpoint</b><span>Stop a request or response, edit it, then let it go.</span></div>
+          <div class="rule"><b>Map Local</b><span>Answer from a file, a folder or text you type.</span></div>
+          <div class="rule"><b>Map Remote</b><span>Send the call to staging instead of production.</span></div>
+          <div class="rule"><b>Rewrite</b><span>Change headers, the address, the body or the status.</span></div>
+          <div class="rule"><b>Block / Allow</b><span>Refuse some hosts, or record only the ones you list.</span></div>
+          <div class="rule"><b>DNS Spoofing</b><span>Point a host at another address, keeping its name.</span></div>
+          <div class="rule"><b>Script</b><span>Write JavaScript for anything the others can’t do.</span></div>
+        </div>
+        <div>
+          <h3>Test the answer you never get</h3>
+          <p>What does your app do when the server says no, replies slowly or sends an empty list? Make it happen without touching the server.</p>
+          <p>Right-click a request to start a rule from it. Limit rules to one app, one method or one GraphQL operation.</p>
+        </div>
+      </div>
+      <div class="job">
+        <div>
+          <h3>Read a whole session at a glance</h3>
+          <p>Overview adds up what you captured: what failed, which hosts were busiest, and which requests were slowest. Click a bar to see the requests behind it.</p>
+        </div>
+        <img class="shot" src="assets/overview.webp" width="2000" height="1520" loading="lazy" alt="The Overview: request counts, activity over time, statuses, busiest hosts, slowest requests and types">
+      </div>
+    </div></section>
+
+    <section class="themes" id="themes"><div class="wrap">
+      <h2>Same data. Your desk.</h2>
+      <p class="lead">Fifteen looks are built in, from the original to Liquid Glass and stock macOS. Here are seven.</p>
+      <div class="picks" role="group" aria-label="Choose a theme"><button type="button" data-theme="trace" aria-pressed="true">TRACE</button><button type="button" data-theme="dark" aria-pressed="false">Dark</button><button type="button" data-theme="matrix" aria-pressed="false">Matrix</button><button type="button" data-theme="blueprint" aria-pressed="false">Blueprint</button><button type="button" data-theme="eink" aria-pressed="false">E-Ink</button><button type="button" data-theme="classic" aria-pressed="false">Classic 95</button><button type="button" data-theme="xp" aria-pressed="false">Classic Blue</button></div>
+      <div class="shot"><img id="theme" src="assets/theme-trace.webp" width="2000" height="1199" loading="lazy" alt="TRACE in the TRACE theme, showing the same sample requests"></div>
+    </div></section>
+
+    <section class="index" id="features"><div class="wrap">
+      <h2>Everything in the box</h2>
+      <div class="group"><h3>Capture</h3><ul><li>Mac apps, browsers and command-line tools</li><li>iPhone, iPad and Android over Wi-Fi</li><li>iOS Simulator and Android Emulator</li><li>Traffic grouped by app and by domain</li><li>HTTP/1.1, HTTP/2, WebSocket and server-sent events</li><li>Pause recording while the proxy keeps running</li><li>Start and stop from the menu bar</li><li>A size limit for long recordings</li></ul></div>
+      <div class="group"><h3>HTTPS</h3><ul><li>Decrypt only the hosts you choose</li><li>Your certificate and its key stay on your Mac</li><li>Apps that reject the certificate pass through untouched</li><li>Client certificates for servers that ask for one</li><li>Your own server and root certificates</li><li>TLS key log for Wireshark</li></ul></div>
+      <div class="group"><h3>Inspect</h3><ul><li>Headers, query, cookies, forms and raw bytes</li><li>JSON search with text, regex, JSONPath or jq</li><li>Protobuf and gRPC with your .proto files</li><li>GraphQL operations by name</li><li>MessagePack, JSON-RPC, JWT, Base64 and dates</li><li>Compare two requests side by side</li><li>Before and after view when a rule changes something</li></ul></div>
+      <div class="group"><h3>Organize</h3><ul><li>Tabs with their own search and filters</li><li>Combine up to ten filter conditions and save them</li><li>Filter from any column title</li><li>Your own columns from headers, queries or JSON</li><li>Six highlight colors, strike-through and comments</li><li>Pin or hide a URL, a service or an app</li></ul></div>
+      <div class="group"><h3>Change</h3><ul><li>Breakpoints on requests, responses or both</li><li>Map Local and Map Remote</li><li>Rewrite headers, addresses, bodies and status</li><li>Block List and Allow List</li><li>DNS Spoofing, No Caching and Block Cookies</li><li>JavaScript rules, also for WebSocket messages</li><li>Match one GraphQL operation</li><li>Rules in folders, and reply templates</li></ul></div>
+      <div class="group"><h3>Send</h3><ul><li>Compose a request or paste a cURL command</li><li>Repeat, edit and repeat, or repeat a whole folder</li><li>Load test with set users, rounds and delay</li><li>Send WebSocket messages</li><li>Copy as code in 17 formats</li><li>Mask credentials before you copy</li></ul></div>
+      <div class="group"><h3>Measure</h3><ul><li>Waterfall with DNS, TCP, TLS, wait and download</li><li>Overview of statuses, hosts, types and slow requests</li><li>Everything a page loaded, in one view</li><li>Save the chart as an image</li></ul></div>
+      <div class="group"><h3>Network</h3><ul><li>Slow connections from presets or your own numbers</li><li>Upstream HTTP, HTTPS and SOCKS5 proxies</li><li>Basic and NTLM sign-in, and PAC files</li><li>A SOCKS5 listener and reverse proxies</li><li>TCP and UDP port forwarding</li></ul></div>
+      <div class="group"><h3>Save and automate</h3><ul><li>TRACE sessions, HAR and CSV</li><li>Postman collections and OpenAPI descriptions</li><li>Auto-save on a schedule</li><li>Mirror responses into a folder as they arrive</li><li>Capture, export and edit rules in the terminal with tracectl</li><li>Back up and restore your setup in one file</li></ul></div>
+    </div></section>
+
+    <section class="tint"><div class="wrap move">
+      <div>
+        <h2>Bring your old setup</h2>
+        <p class="lead">Coming from Charles or Proxyman? TRACE opens their sessions and imports their rules. It shows what will change before it changes anything.</p>
+      </div>
+      <ul>
+        <li><strong>From Charles:</strong> JSON and XML sessions, HAR files, and exported settings.</li>
+        <li><strong>From Proxyman:</strong> logs, HAR files, and exported tools.</li>
+        <li><strong>Not carried over:</strong> passwords and certificates. Charles’ own .chls and .chlz files need saving as JSON or HAR first.</li>
+      </ul>
+    </div></section>
+
+    <section id="privacy"><div class="wrap move">
+      <div>
+        <h2>Your traffic stays yours</h2>
+        <p class="lead">Captures are written to your Mac and nowhere else. TRACE needs no account. When you enter a key, only the key and a short code for your Mac are sent.</p>
+      </div>
+      <ul>
+        <li><strong>HTTPS stays closed until you allow it.</strong> You trust a certificate made on your Mac, then name the hosts to read.</li>
+        <li><strong>Your network settings come back.</strong> TRACE restores them when you stop, and a separate helper does it if the app crashes.</li>
+        <li><strong>Take care when sharing.</strong> Saved sessions can hold passwords and tokens, just like the traffic they came from.</li>
+      </ul>
+    </div></section>
+
+    <section class="tint" id="download" style="background:var(--green)"><div class="wrap get">
+      <div>
+        <h2>Coming soon</h2>
+        <p class="lead" style="color:var(--ink);margin-top:18px">The first public version is on its way. Every feature works for 7 days, with no account and no card. After that, TRACE is $45 a year for up to 3 Macs, or ₹1,999 in India.</p>
+      </div>
+      <dl>
+        <div><dt>Price</dt><dd>$45 a year, or ₹1,999 in India, for up to 3 Macs</dd></div>
+        <div><dt>Needs</dt><dd>macOS 14 or later on a Mac with Apple silicon</dd></div>
+        <div><dt>Checked</dt><dd>Signed with a Developer ID and notarized by Apple</dd></div>
+      </dl>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap">
+    <span>© 2026 Supr Design</span>
+    <span>Charles and Proxyman belong to their owners. TRACE is not connected with either.</span>
+    <a href="https://github.com/Supr-Design/Trace-releases/releases">Release history</a>
+  </div></footer>
+</body>
+</html>
