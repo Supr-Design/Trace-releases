@@ -4,11 +4,11 @@
 
 TRACE is an HTTP and HTTPS debugging proxy for macOS. Watch what your apps send, change it on the way, and send it again.
 
-The website is **[supr.design/trace](https://supr.design/trace/)**. This repository will host the installer. The source code is not public.
+The website is **[supr.design/trace](https://supr.design/trace/)**. This repository hosts the installer. The source code is not public.
 
-## Coming soon
+## Download
 
-The first public version is on its way. The installer will be on this repository's releases page.
+Get the `.pkg` from the [latest release](https://github.com/Supr-Design/Trace-releases/releases/latest) and open it. It puts TRACE in Applications.
 
 - Every feature works for 7 days, without an account. After that, TRACE is $45 a year for up to 3 Macs, or ₹1,999 in India.
 - Needs macOS 14 or later on a Mac with Apple silicon.
