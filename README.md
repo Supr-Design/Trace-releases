@@ -4,7 +4,7 @@
 
 TRACE is an HTTP and HTTPS debugging proxy for macOS. Watch what your apps send, change it on the way, and send it again.
 
-This repository hosts the website, **[supr-design.github.io/Trace-releases](https://supr-design.github.io/Trace-releases/)**, and will host the installer. The source code is not public.
+The website is **[supr.design/trace](https://supr.design/trace/)**. This repository will host the installer. The source code is not public.
 
 ## Coming soon
 
